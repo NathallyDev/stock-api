@@ -1,0 +1,77 @@
+/* Tema da documentação (Scalar) na paleta do portfólio da Náthally.
+   Espresso #19110C · Cobre #B55A2E · Ruivo escuro #8A3A1C · Ouro #C6A46A
+   Hera #6F7D3F · Olhos #8A9A55 · Creme #F6EFE9 · Pele #E8DCD2 · Taupe #6E5A4E */
+@font-face{font-family:"Hanken Grotesk";font-weight:400;font-display:swap;src:url(/fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:600;font-display:swap;src:url(/fonts/hanken-grotesk-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:700;font-display:swap;src:url(/fonts/schibsted-grotesk-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  --scalar-font:"Hanken Grotesk",system-ui,sans-serif;
+  --scalar-font-code:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --scalar-radius:8px;
+  --scalar-radius-lg:10px;
+  --scalar-radius-xl:12px;
+}
+.light-mode{
+  --scalar-color-1:#19110C;
+  --scalar-color-2:#4A3A30;
+  --scalar-color-3:#6E5A4E;
+  --scalar-color-accent:#8A3A1C;
+  --scalar-background-1:#FFFFFF;
+  --scalar-background-2:#F6EFE9;
+  --scalar-background-3:#EFE5DC;
+  --scalar-background-accent:color-mix(in srgb,#B55A2E 12%,transparent);
+  --scalar-border-color:#E8DCD2;
+  --scalar-color-green:#6F7D3F;
+  --scalar-color-red:#8E3A3E;
+  --scalar-color-yellow:#A8823E;
+  --scalar-color-blue:#2B6A7A;
+  --scalar-color-orange:#B55A2E;
+  --scalar-color-purple:#7A4A6E;
+  --scalar-button-1:#19110C;
+  --scalar-button-1-color:#F6EFE9;
+  --scalar-button-1-hover:#2B1B12;
+}
+.dark-mode{
+  --scalar-color-1:#F6EFE9;
+  --scalar-color-2:#C9B9AC;
+  --scalar-color-3:#9C8A7D;
+  --scalar-color-accent:#C6A46A;
+  --scalar-background-1:#19110C;
+  --scalar-background-2:#1F150F;
+  --scalar-background-3:#2B1B12;
+  --scalar-background-accent:color-mix(in srgb,#C6A46A 14%,transparent);
+  --scalar-border-color:#3A2A20;
+  --scalar-color-green:#8A9A55;
+  --scalar-color-red:#C26A6E;
+  --scalar-color-yellow:#C6A46A;
+  --scalar-color-blue:#7FB3C0;
+  --scalar-color-orange:#D9773F;
+  --scalar-color-purple:#B48AAA;
+  --scalar-button-1:#C6A46A;
+  --scalar-button-1-color:#19110C;
+  --scalar-button-1-hover:#D6B880;
+}
+.light-mode .t-doc__sidebar,.light-mode{
+  --scalar-sidebar-background-1:#F6EFE9;
+  --scalar-sidebar-color-1:#19110C;
+  --scalar-sidebar-color-2:#6E5A4E;
+  --scalar-sidebar-border-color:#E8DCD2;
+  --scalar-sidebar-item-hover-background:#EFE5DC;
+  --scalar-sidebar-item-active-background:color-mix(in srgb,#B55A2E 14%,transparent);
+  --scalar-sidebar-color-active:#8A3A1C;
+  --scalar-sidebar-search-background:#FFFFFF;
+  --scalar-sidebar-search-border-color:#E8DCD2;
+}
+.dark-mode .t-doc__sidebar,.dark-mode{
+  --scalar-sidebar-background-1:#1F150F;
+  --scalar-sidebar-color-1:#F6EFE9;
+  --scalar-sidebar-color-2:#C9B9AC;
+  --scalar-sidebar-border-color:#3A2A20;
+  --scalar-sidebar-item-hover-background:#2B1B12;
+  --scalar-sidebar-item-active-background:color-mix(in srgb,#C6A46A 16%,transparent);
+  --scalar-sidebar-color-active:#C6A46A;
+  --scalar-sidebar-search-background:#19110C;
+  --scalar-sidebar-search-border-color:#3A2A20;
+}
+h1,h2,h3,.section-header,.section-header-label{font-family:"Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-.01em}
